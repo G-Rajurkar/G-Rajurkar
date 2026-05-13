@@ -1,7 +1,3 @@
-Certainly! Here's a professional and engaging intro page for G-Rajurkar's GitHub profile:
-
----
-
 # Hi, I'm G-Rajurkar 👋
 
 🌟 Passionate Software Developer | Open Source Enthusiast | Problem Solver
@@ -45,5 +41,3 @@ Feel free to explore my repositories and reach out if you'd like to collaborate 
 Let's build something amazing together! 🚀
 
 ---
-
-Would you like me to customize this further with specific skills or projects?
